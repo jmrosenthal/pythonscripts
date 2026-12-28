@@ -50,14 +50,14 @@ python3 media_gallery.py /pfad/zu/medien -r -t "Meine Medien"
 python3 media_gallery.py --help
 ```
 
-# Im aktuellen Verzeichnis
+#### Im aktuellen Verzeichnis
 python3 media_gallery.py
 
-# Anderes Verzeichnis + eigener Ausgabename
+####  Anderes Verzeichnis + eigener Ausgabename
 python3 media_gallery.py /pfad/zu/medien -o meine_galerie.html
 
-# Auch Unterordner durchsuchen
+####  Auch Unterordner durchsuchen
 python3 media_gallery.py /pfad/zu/medien -r -t "Meine Medien"
 
-# Hilfe anzeigen
+####  Hilfe anzeigen
 python3 media_gallery.py --help
