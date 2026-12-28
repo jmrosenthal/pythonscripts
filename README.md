@@ -39,4 +39,25 @@ python delete_empty_dirs.py --dry-run
 python delete_empty_dirs.py /pfad/zum/ordner
 ```
 
+### 4. Verzeichnis als html darstellen
 
+Stellt Bilder, Videos und PDFs als html-Seite dar.
+
+```bash
+python3 media_gallery.py
+python3 media_gallery.py /pfad/zu/medien -o meine_galerie.html
+python3 media_gallery.py /pfad/zu/medien -r -t "Meine Medien"
+python3 media_gallery.py --help
+```
+
+# Im aktuellen Verzeichnis
+python3 media_gallery.py
+
+# Anderes Verzeichnis + eigener Ausgabename
+python3 media_gallery.py /pfad/zu/medien -o meine_galerie.html
+
+# Auch Unterordner durchsuchen
+python3 media_gallery.py /pfad/zu/medien -r -t "Meine Medien"
+
+# Hilfe anzeigen
+python3 media_gallery.py --help
